@@ -39,6 +39,7 @@ The group members, class and date are filled in at the top.
 - `solar-cooker-page.png` — the full manual page.
 - `solar-cooker-manual-cover.png` — the manual cover and first sections.
 - `manual.mjs` — the Unit 2 manual text, tables, data cards and works cited.
+- `huijia-logo.png` — the school logo, embedded into the page.
 - `build.mjs` — assembles the manual and the two models.
 - `model.mjs` — pure optical model: paraboloid, focal point, reflection.
 - `parts.mjs` — all 74 parts and the exploded assembly.

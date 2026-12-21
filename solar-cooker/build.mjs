@@ -1,4 +1,4 @@
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import * as k from "./kit/iso-kit.mjs";
@@ -282,7 +282,7 @@ const termsSection = `
   <dl class="terms">${terms.map(([term, meaning]) => `<div><dt>${term}</dt><dd>${meaning}</dd></div>`).join("")}</dl>
 </section>`;
 
-const head = manualHead;
+const head = manualHead.replace("__SCHOOL_LOGO__", `data:image/png;base64,${readFileSync(join(HERE, "huijia-logo.png")).toString("base64")}`);
 
 const whyRays = `
 <section class="section" aria-labelledby="why-title"><div class="section-head"><span class="eyebrow">Optics</span><h2 id="why-title">Why the rays meet</h2></div><div class="why-grid"><div><p>For a paraboloid opening along the optical axis, the surface is <em>z</em> = <em>r</em>² / (4<em>f</em>). With <em>f</em> = 0.60 m, the rim (radius 0.60 m) sits 0.15 m above the vertex and the rim angle is 90°. The normal to the surface at each point is the angle bisector of the incident ray and the reflected ray, so every incident ray parallel to the principal axis is reflected through the focal point.</p><p>The drawing uses the ideal case: parallel incident rays. The Sun's disk is about 0.53° across, so real rays arrive within ±0.27° of parallel and form a small image at F rather than an infinitesimal point. That is why the receiver has a finite size.</p></div><div class="formula"><span>Surface</span><strong><em>z</em> = <em>r</em>² / (4<em>f</em>)</strong><span>Focus</span><strong><em>F</em> = (0, 0, <em>f</em>) above the vertex</strong><span>Rim angle</span><strong>2 arctan(<em>R</em> / <em>f</em>) = 90°</strong><span>Focal ratio</span><strong><em>f</em> / <em>D</em> = 0.50</strong></div></div></section>`;

@@ -4,9 +4,12 @@
 
 export const MANUAL_CSS = `
 .manual-head{margin:0 0 28px}
+.school-mark{display:flex;justify-content:center;margin:0 auto 16px}
+.school-mark img{display:block;width:clamp(126px,15vw,156px);height:auto;background:#fff;padding:12px;border-radius:14px;box-shadow:0 0 0 1px var(--anatomy-shade-2)}
 .manual-kicker{font:600 11px/1.2 var(--anatomy-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--anatomy-mid);margin:20px 0 0}
 .manual-title{font:700 clamp(46px,7vw,68px)/.92 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.055em;color:var(--anatomy-strong);margin:8px 0 6px}
 .manual-subtitle{font:500 clamp(18px,2.2vw,24px)/1.25 ui-sans-serif,system-ui,sans-serif;letter-spacing:-.02em;color:var(--anatomy-text);margin:0}
+.manual-head .topline{justify-content:center}
 .manual-meta{font:500 11px/1.6 var(--anatomy-mono);letter-spacing:.03em;color:var(--anatomy-muted);border-top:1px solid var(--anatomy-shade-2);border-bottom:1px solid var(--anatomy-shade-2);padding:11px 0;margin:20px 0 18px}
 .compare-wrap{overflow-x:auto;margin:16px 0 0;border-top:1px solid var(--anatomy-shade-2)}
 .compare{width:100%;border-collapse:collapse;min-width:560px;font-size:13px;line-height:1.55}
@@ -50,7 +53,8 @@ export const MANUAL_CSS = `
 
 export const manualHead = `
 <header class="manual-head">
-  <div class="topline"><span class="eyebrow">Student user manual</span><span class="topline-note">Unit 2: Sound and Light</span></div>
+  <div class="school-mark"><img src="__SCHOOL_LOGO__" alt="Huijia School logo"></div>
+  <div class="topline"><span class="topline-note">Unit 2: Sound and Light</span></div>
   <p class="manual-kicker">A User's Manual for Tibet</p>
   <h1 class="manual-title">THE SOLAR OVEN</h1>
   <p class="manual-subtitle">A simple way to cook with sunlight</p>

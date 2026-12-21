@@ -5,7 +5,7 @@ import * as k from "./kit/iso-kit.mjs";
 import { kitScript } from "./scripts/inline-kit.mjs";
 import { makeParts, fitPoints, petalMove } from "./parts.mjs";
 import { rayDiagramSvg, RAY_CSS } from "./raydiagram.mjs";
-import { MANUAL_CSS, manualHead, manualProblem, manualWhat, manualHow, manualHowSteps, mirrorCompare, stoveCompare, tibet, environment, useOven, safetySimple, worksCited, reflection } from "./manual.mjs";
+import { MANUAL_CSS, manualHead, manualProblem, manualWhat, manualHow, manualHowSteps, mirrorCompare, stoveCompare, tibet, environment, useOven, safetySimple, worksCited } from "./manual.mjs";
 import { SPEC, FOCUS_Z, VERTEX_Z, APERTURE_DIAMETER, FOCAL_LENGTH, FOCUS, mirrorHit, RIM_ANGLE_DEG } from "./model.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -287,7 +287,7 @@ const head = manualHead;
 const whyRays = `
 <section class="section" aria-labelledby="why-title"><div class="section-head"><span class="eyebrow">Optics</span><h2 id="why-title">Why the rays meet</h2></div><div class="why-grid"><div><p>For a paraboloid opening along the optical axis, the surface is <em>z</em> = <em>r</em>² / (4<em>f</em>). With <em>f</em> = 0.60 m, the rim (radius 0.60 m) sits 0.15 m above the vertex and the rim angle is 90°. The normal to the surface at each point is the angle bisector of the incident ray and the reflected ray, so every incident ray parallel to the principal axis is reflected through the focal point.</p><p>The drawing uses the ideal case: parallel incident rays. The Sun's disk is about 0.53° across, so real rays arrive within ±0.27° of parallel and form a small image at F rather than an infinitesimal point. That is why the receiver has a finite size.</p></div><div class="formula"><span>Surface</span><strong><em>z</em> = <em>r</em>² / (4<em>f</em>)</strong><span>Focus</span><strong><em>F</em> = (0, 0, <em>f</em>) above the vertex</strong><span>Rim angle</span><strong>2 arctan(<em>R</em> / <em>f</em>) = 90°</strong><span>Focal ratio</span><strong><em>f</em> / <em>D</em> = 0.50</strong></div></div></section>`;
 
-const appendix = `<details class="appendix"><summary>Appendix: technical details, parts and science words</summary><div class="appendix-body">${specStrip}${whyRays}${termsSection}${partsSection}</div></details>`;
+const appendix = `<details class="appendix" id="appendix"><summary><span class="appendix-kicker">Appendix</span><span class="appendix-title">74-part anatomy, technical details and science words</span></summary><div class="appendix-body">${specStrip}${whyRays}${termsSection}${partsSection}</div></details>`;
 
 const live = `
 const P = ${JSON.stringify(P)};
@@ -472,7 +472,7 @@ const html = k.pageHtml({
   title: "The Solar Oven — A User's Manual for Tibet",
   theme: THEME,
   width: 860,
-  body: `${head}<style>${PAGE_CSS}${MANUAL_CSS}${RAY_CSS}</style>${manualProblem}${manualWhat}${anatomyPlate}<div class="controls"><button class="control" type="button" data-toggle aria-pressed="false">Take apart</button><span class="control-note">Space / Enter also toggles. Home assembles, End takes apart.</span><span class="sr-only" data-live aria-live="polite"></span></div>${manualHow}<div class="ray-figure">${rayPlate}</div>${manualHowSteps}${mirrorCompare}${stoveCompare}${tibet}${environment}${useOven}${safetySimple}${worksCited}${reflection}${appendix}<footer class="credit"><span>The Solar Oven · a user's manual for Tibet</span><span>Built with the Anatomy toolkit · optical model: z = r²/(4f), f = 0.60 m, D = 1.20 m</span></footer>`,
+  body: `${head}<style>${PAGE_CSS}${MANUAL_CSS}${RAY_CSS}</style>${manualProblem}${manualWhat}${anatomyPlate}<div class="controls"><button class="control" type="button" data-toggle aria-pressed="false">Take apart</button><span class="control-note">Space / Enter also toggles. Home assembles, End takes apart.</span><span class="sr-only" data-live aria-live="polite"></span></div>${manualHow}<div class="ray-figure">${rayPlate}</div>${manualHowSteps}${mirrorCompare}${stoveCompare}${tibet}${environment}${useOven}${safetySimple}${worksCited}${appendix}<footer class="credit"><span>The Solar Oven · a user's manual for Tibet</span><span>Built with the Anatomy toolkit · optical model: z = r²/(4f), f = 0.60 m, D = 1.20 m</span></footer>`,
   script: kitScript() + live,
 });
 

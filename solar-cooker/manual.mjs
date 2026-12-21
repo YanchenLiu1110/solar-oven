@@ -32,14 +32,19 @@ export const MANUAL_CSS = `
 .works-cited{border-top:1px solid var(--anatomy-shade-2);padding-top:6px}
 .works-cited p{font-size:12.5px;line-height:1.6;color:var(--anatomy-text);margin:0 0 11px;padding-left:1.5em;text-indent:-1.5em;overflow-wrap:anywhere}
 .works-cited em{color:var(--anatomy-hi)}
-.appendix{margin:54px 0 0;border-top:1px solid var(--anatomy-shade-2);padding-top:16px}
-.appendix>summary{cursor:pointer;font:600 12px/1.4 var(--anatomy-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--anatomy-mid);list-style-position:outside;padding:4px 0}
-.appendix>summary:hover{color:var(--anatomy-hi)}
-.appendix-body{padding-top:8px}
+.appendix{margin:54px 0 0;border:1px solid var(--anatomy-mid);border-radius:2px;padding:0;background:var(--anatomy-shade-1);overflow:hidden}
+.appendix>summary{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:20px 22px;cursor:pointer;list-style:none;color:var(--anatomy-strong);transition:background .18s ease}
+.appendix>summary::-webkit-details-marker{display:none}
+.appendix>summary::after{content:"OPEN  →";margin-left:auto;font:700 11px/1.2 var(--anatomy-mono);letter-spacing:.1em;color:var(--anatomy-hi);white-space:nowrap}
+.appendix[open]>summary::after{content:"CLOSE  −"}
+.appendix>summary:hover{background:var(--anatomy-shade-2)}
+.appendix-kicker{font:700 10px/1.2 var(--anatomy-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--anatomy-mid)}
+.appendix-title{font:600 17px/1.3 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.015em;color:var(--anatomy-strong)}
+.appendix-body{padding:2px 22px 20px}
 .appendix .section{margin-top:36px}
 .appendix .spec-strip{margin-top:20px}
 @media(max-width:760px){.data-grid{grid-template-columns:1fr}.manual-title{font-size:54px}}
-@media(max-width:600px){.compare{min-width:0;font-size:11.5px}.compare th,.compare td{padding-left:8px;padding-right:8px}.compare-wrap{overflow-x:visible}}
+@media(max-width:600px){.compare{min-width:0;font-size:11.5px}.compare th,.compare td{padding-left:8px;padding-right:8px}.compare-wrap{overflow-x:visible}.appendix>summary{padding:16px;gap:6px 12px}.appendix-title{font-size:14px}.appendix-body{padding:2px 14px 16px}}
 @media(max-width:480px){.compare{font-size:12px}.fact-number{font-size:34px}.manual-title{font-size:44px}}
 `;
 
@@ -49,7 +54,7 @@ export const manualHead = `
   <p class="manual-kicker">A User's Manual for Tibet</p>
   <h1 class="manual-title">THE SOLAR OVEN</h1>
   <p class="manual-subtitle">A simple way to cook with sunlight</p>
-  <p class="manual-meta">Group members: ______ &nbsp;&nbsp; Class: ______ &nbsp;&nbsp; Date: ______</p>
+  <p class="manual-meta">Group members: Richard Liu Yanchen and Tyrone Zhao Youze &nbsp;&nbsp; Class: 8.4 &nbsp;&nbsp; Date: 12/24/2016</p>
   <p class="intro">This manual is for families in remote areas of Tibet. It shows how a solar oven can replace a wood stove. A solar oven uses the Sun, not wood. It can cook food and boil water.</p>
 </header>`;
 
@@ -162,12 +167,6 @@ export const worksCited = `
   </div>
 </section>`;
 
-export const reflection = `
-<section class="section" id="reflection" aria-labelledby="reflection-title">
-  <div class="section-head"><span class="eyebrow">Student reflection</span><h2 id="reflection-title">What I learned</h2></div>
-  <p>I learned that a concave mirror can collect sunlight and send it to one point. I also learned that a solar oven can save wood and make less smoke. I think it can help families in Tibet. But it needs strong sunlight, so it cannot replace the wood stove every day. This project showed me how science can help people.</p>
-</section>`;
-
 export default {
   MANUAL_CSS,
   manualHead,
@@ -182,5 +181,4 @@ export default {
   useOven,
   safetySimple,
   worksCited,
-  reflection,
 };

@@ -27,7 +27,7 @@ Home assembles; End takes it apart. `solar-cooker-light.html` is the same
 light-theme page, and `solar-cooker-dark.html` is the dark build.
 
 To open directly in the fully exploded state, append `?apart=1` to the URL.
-The group, class and date lines at the top are left blank for the student.
+The group members, class and date are filled in at the top.
 
 ## Files
 

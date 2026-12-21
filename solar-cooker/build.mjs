@@ -9,7 +9,7 @@ import { MANUAL_CSS, manualHead, manualProblem, manualWhat, manualHow, manualHow
 import { SPEC, FOCUS_Z, VERTEX_Z, APERTURE_DIAMETER, FOCAL_LENGTH, FOCUS, mirrorHit, RIM_ANGLE_DEG } from "./model.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const THEME = process.argv.includes("--light") ? "light" : "dark";
+const THEME = "light";
 const WIDTH = 520;
 const HEIGHT = 656;
 
@@ -310,6 +310,16 @@ const nodes = [...stage.querySelectorAll("[data-assembly]")].filter((node) => no
 for (const node of nodes) node.__move = node.dataset.move ? JSON.parse(node.dataset.move) : MOVES[node.dataset.assembly];
 const springs = Object.fromEntries(ASSEMBLIES.map((id) => [id, { x: 0, v: 0, target: 0, pending: null }]));
 const query = new URLSearchParams(location.search);
+const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
+function setTheme(theme) {
+  theme = theme === "dark" ? "dark" : "light";
+  document.body.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+  for (const button of themeButtons) button.setAttribute("aria-pressed", String(button.dataset.themeChoice === theme));
+  try { localStorage.setItem("solar-oven-theme", theme); } catch {}
+}
+for (const button of themeButtons) button.addEventListener("click", () => setTheme(button.dataset.themeChoice));
+{ const wanted = query.get("theme"); let stored = null; try { stored = localStorage.getItem("solar-oven-theme"); } catch {} setTheme(wanted === "light" || wanted === "dark" ? wanted : stored === "dark" ? "dark" : "light"); }
 let clock = 0, frame = 0, last = 0, visible = true, touring = !still.matches && query.get("tour") !== "0";
 let goal = 0, idleTimer = 0, tourTimer = 0;
 const clamp = (value, lo, hi) => Math.min(hi, Math.max(lo, value));
@@ -476,7 +486,5 @@ const html = k.pageHtml({
   script: kitScript() + live,
 });
 
-const outName = THEME === "light" ? "solar-cooker-light.html" : "solar-cooker-dark.html";
-writeFileSync(join(HERE, outName), html);
-if (THEME === "light") writeFileSync(join(HERE, "solar-cooker.html"), html);
-console.log("wrote", outName, "·", APERTURE_DIAMETER, "cm aperture ·", FOCAL_LENGTH, "cm focal length ·", Math.round(RIM_ANGLE_DEG), "deg rim angle");
+writeFileSync(join(HERE, "solar-cooker.html"), html);
+console.log("wrote solar-cooker.html ·", APERTURE_DIAMETER, "cm aperture ·", FOCAL_LENGTH, "cm focal length ·", Math.round(RIM_ANGLE_DEG), "deg rim angle");

@@ -4,6 +4,13 @@
 
 export const MANUAL_CSS = `
 .manual-head{margin:0 0 28px}
+.theme-switch{position:fixed;top:18px;right:18px;z-index:200;display:flex;gap:2px;padding:4px;border:1px solid var(--anatomy-shade-2);border-radius:999px;background:var(--anatomy-card);box-shadow:0 4px 16px -8px #0007}
+.theme-button{appearance:none;border:0;border-radius:999px;background:transparent;color:var(--anatomy-muted);font:600 10px/1 var(--anatomy-mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;cursor:pointer;transition:background .18s ease,color .18s ease}
+.theme-button:hover{color:var(--anatomy-strong)}
+.theme-button[aria-pressed="true"]{background:var(--anatomy-hi);color:var(--anatomy-card)}
+.theme-button:focus-visible{outline:1px solid var(--anatomy-mid);outline-offset:2px}
+@media(max-width:480px){.theme-switch{top:10px;right:10px}.theme-button{padding:6px 9px;font-size:9px}}
+@media print{.theme-switch{display:none}}
 .school-mark{display:flex;justify-content:center;margin:0 auto 16px}
 .school-mark img{display:block;width:clamp(126px,15vw,156px);height:auto;background:#fff;padding:12px;border-radius:14px;box-shadow:0 0 0 1px var(--anatomy-shade-2)}
 .manual-kicker{font:600 11px/1.2 var(--anatomy-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--anatomy-mid);margin:20px 0 0}
@@ -53,6 +60,10 @@ export const MANUAL_CSS = `
 
 export const manualHead = `
 <header class="manual-head">
+  <div class="theme-switch" role="group" aria-label="Page theme">
+    <button type="button" class="theme-button" data-theme-choice="light" aria-pressed="true">Light</button>
+    <button type="button" class="theme-button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+  </div>
   <div class="school-mark"><img src="__SCHOOL_LOGO__" alt="Huijia School logo"></div>
   <div class="topline"><span class="topline-note">Unit 2: Sound and Light</span></div>
   <p class="manual-kicker">A User's Manual for Tibet</p>

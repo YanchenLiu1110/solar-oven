@@ -16,23 +16,23 @@ The page combines the manual with two technical models:
 
 The manual body has eight short sections, a simple comparison with a concave
 mirror, two data examples for the environmental factor, a use guide, safety
-advice, a works-cited list in MLA format and a student reflection. The
+advice and a works-cited list in MLA format. The
 technical parts list, glossary and design numbers are in a collapsed appendix.
 
 ## Open
 
 Open `solar-cooker.html` in a browser. Click the cooker (or press Space/Enter)
 to take it apart and put it back together. The idle tour cycles the two states.
-Home assembles; End takes it apart. `solar-cooker-light.html` is the same
-light-theme page, and `solar-cooker-dark.html` is the dark build.
+Home assembles; End takes it apart. The Light/Dark switch at the top right
+changes the whole page in place.
 
 To open directly in the fully exploded state, append `?apart=1` to the URL.
-The group members, class and date are filled in at the top.
+To start in the dark theme, append `?theme=dark`. The group members, class and
+date are filled in at the top.
 
 ## Files
 
-- `solar-cooker.html` — light theme, default build (the manual).
-- `solar-cooker-light.html`, `solar-cooker-dark.html` — explicit themes.
+- `solar-cooker.html` — the single manual with the Light/Dark switch.
 - `solar-cooker-anatomy-exploded.png` — the fully taken-apart figure.
 - `solar-cooker-anatomy-assembled.png` — the working, assembled figure.
 - `solar-cooker-ray-diagram.png` — Fig 2.
@@ -49,12 +49,11 @@ The group members, class and date are filled in at the top.
 ## Rebuild
 
 ```sh
-node build.mjs --light
 node build.mjs
 ```
 
-`build.mjs --light` writes `solar-cooker-light.html` and `solar-cooker.html`;
-`build.mjs` writes `solar-cooker-dark.html`.
+This writes the single `solar-cooker.html`. The page itself contains the theme
+switch and both theme token sets.
 
 ## Assignment map
 

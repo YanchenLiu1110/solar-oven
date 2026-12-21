@@ -54,7 +54,7 @@ export const manualHead = `
   <p class="manual-kicker">A User's Manual for Tibet</p>
   <h1 class="manual-title">THE SOLAR OVEN</h1>
   <p class="manual-subtitle">A simple way to cook with sunlight</p>
-  <p class="manual-meta">Group members: Richard Liu Yanchen and Tyrone Zhao Youze &nbsp;&nbsp; Class: 8.4 &nbsp;&nbsp; Date: 12/24/2016</p>
+  <p class="manual-meta">Group members: Richard Liu Yanchen (刘衍辰) and Tyrone Zhao Youze (赵友泽) &nbsp;&nbsp; Class: 8.4 &nbsp;&nbsp; Date: 12/24/2016</p>
   <p class="intro">This manual is for families in remote areas of Tibet. It shows how a solar oven can replace a wood stove. A solar oven uses the Sun, not wood. It can cook food and boil water.</p>
 </header>`;
 

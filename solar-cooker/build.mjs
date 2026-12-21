@@ -5,6 +5,7 @@ import * as k from "./kit/iso-kit.mjs";
 import { kitScript } from "./scripts/inline-kit.mjs";
 import { makeParts, fitPoints, petalMove } from "./parts.mjs";
 import { rayDiagramSvg, RAY_CSS } from "./raydiagram.mjs";
+import { MANUAL_CSS, manualHead, manualProblem, manualWhat, manualHow, manualHowSteps, mirrorCompare, stoveCompare, tibet, environment, useOven, safetySimple, worksCited, reflection } from "./manual.mjs";
 import { SPEC, FOCUS_Z, VERTEX_Z, APERTURE_DIAMETER, FOCAL_LENGTH, FOCUS, mirrorHit, RIM_ANGLE_DEG } from "./model.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -99,7 +100,7 @@ h1{font:650 clamp(32px,5vw,48px)/1.04 ui-sans-serif,system-ui,-apple-system,"Seg
 .safety{border-left:2px solid var(--anatomy-mid);padding:4px 0 4px 14px;font-size:12px;line-height:1.55;color:var(--anatomy-muted);margin:42px 0 0;max-width:80ch}
 .credit{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--anatomy-shade-2);margin-top:42px;padding-top:16px;font:500 10px/1.5 var(--anatomy-mono);letter-spacing:.03em;color:var(--anatomy-muted)}
 @media(max-width:760px){.spec-strip{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr;gap:20px}.terms{grid-template-columns:1fr}.parts-grid{grid-template-columns:1fr}}
-@media(max-width:480px){.spec-strip{grid-template-columns:repeat(2,1fr)}.terms>div{grid-template-columns:1fr;gap:4px}.topline{display:block}.topline-note{display:block;margin-top:6px}}
+@media(max-width:480px){.spec-strip{grid-template-columns:repeat(2,1fr)}.terms>div{grid-template-columns:1fr;gap:4px}}
 `;
 
 const mirrorPetals = parts.mirrors
@@ -128,23 +129,23 @@ const bodySvg = k.figureSvg({
 
 const anatomyPlate = k.plateHtml({
   fig: "Fig 1",
-  title: "Parabolic solar cooker",
+  title: "The Solar Oven",
   hint: "Click to take apart / assemble",
   readout: "assembled · f = 0.60 m",
   keys: [
-    { mark: "raised", label: "Structure: base, mast, yoke, dish back and ribs" },
-    { mark: "flat", label: "Concave mirror: 12 petals forming one paraboloid" },
-    { mark: "lit", label: "Incident and reflected rays; the receiver at F" },
-    { mark: "dashed", label: "Elevation quadrant and azimuth scale" },
+    { mark: "raised", label: "Structure: base, post, frame and dish" },
+    { mark: "flat", label: "The concave mirror: 12 mirror petals" },
+    { mark: "lit", label: "Incident rays, reflected rays and the pot at F" },
+    { mark: "dashed", label: "Handwheels and scales that turn the dish" },
   ],
   caption:
-    "A 1.20 m point-focus solar cooker in six assemblies. The 12 concave mirror petals together form one paraboloid with focal length f = 0.60 m and aperture D = 1.20 m. Sunlight from the Sun (the light source) arrives as parallel incident rays; the reflected rays from every part of the dish converge at the focal point F, where the receiver pot absorbs the concentrated solar energy. The altitude–azimuth mount turns the optical axis toward the Sun, then the azimuth worm and elevation quadrant lock it. Fasteners and the steam are drawn but not counted in the 74 parts.",
+    "The Solar Oven. The big dish is one concave mirror made of 12 mirror petals. The pot sits at the focal point F. Incident rays come from the Sun. Reflected rays go to the pot. Click the cooker to take it apart and see its parts.",
   body: `<div class="iso-stage anatomy-stage" tabindex="0" role="button" aria-pressed="false" aria-label="Solar cooker anatomy. Press Space or Enter to take it apart or assemble it.">${bodySvg}</div>`,
 });
 
 const rayPlate = k.plateHtml({
   fig: "Fig 2",
-  title: "Ray diagram",
+  title: "How the rays meet",
   hint: "Concave mirror in section",
   readout: "f = 0.60 m · D = 1.20 m",
   keys: [
@@ -153,7 +154,7 @@ const rayPlate = k.plateHtml({
     { mark: "dashed", label: "Principal axis" },
   ],
   caption:
-    "The same parabolic mirror drawn as a middle-school ray diagram. The Sun is the light source and is so far away that its rays arrive parallel (the Sun subtends about 0.53°, so real rays are parallel to within 0.27°). Every incident ray parallel to the principal axis reflects through the focal point F, where the receiver absorbs the solar energy as heat. This is a concave mirror, not a lens: the rays are bent by reflection, not refraction.",
+    "The Sun is the light source. The incident rays come in parallel. The concave mirror sends the reflected rays to the focal point F. The pot is at F. The rays reflect; they do not pass through a lens. This is a concave mirror, not a lens.",
   body: `<div class="ray-scroll">${rayDiagramSvg()}</div>`,
 });
 
@@ -281,12 +282,12 @@ const termsSection = `
   <dl class="terms">${terms.map(([term, meaning]) => `<div><dt>${term}</dt><dd>${meaning}</dd></div>`).join("")}</dl>
 </section>`;
 
-const head = `
-<header class="page-head">
-  <div class="topline"><span class="eyebrow">Anatomy figure</span><span class="topline-note">1.20 m point-focus solar cooker</span></div>
-  <h1>Sunlight, one focal point, one boiling pot</h1>
-  <p class="intro">A parabolic solar cooker collects sunlight over a 1.20 m dish and concentrates it on a receiver at the focal point. Take the cooker apart to read its structure, then follow a ray from the Sun to the pot. The section ray diagram is the mirror counterpart of the convex-lens diagrams in a physics textbook.</p>
-</header>`;
+const head = manualHead;
+
+const whyRays = `
+<section class="section" aria-labelledby="why-title"><div class="section-head"><span class="eyebrow">Optics</span><h2 id="why-title">Why the rays meet</h2></div><div class="why-grid"><div><p>For a paraboloid opening along the optical axis, the surface is <em>z</em> = <em>r</em>² / (4<em>f</em>). With <em>f</em> = 0.60 m, the rim (radius 0.60 m) sits 0.15 m above the vertex and the rim angle is 90°. The normal to the surface at each point is the angle bisector of the incident ray and the reflected ray, so every incident ray parallel to the principal axis is reflected through the focal point.</p><p>The drawing uses the ideal case: parallel incident rays. The Sun's disk is about 0.53° across, so real rays arrive within ±0.27° of parallel and form a small image at F rather than an infinitesimal point. That is why the receiver has a finite size.</p></div><div class="formula"><span>Surface</span><strong><em>z</em> = <em>r</em>² / (4<em>f</em>)</strong><span>Focus</span><strong><em>F</em> = (0, 0, <em>f</em>) above the vertex</strong><span>Rim angle</span><strong>2 arctan(<em>R</em> / <em>f</em>) = 90°</strong><span>Focal ratio</span><strong><em>f</em> / <em>D</em> = 0.50</strong></div></div></section>`;
+
+const appendix = `<details class="appendix"><summary>Appendix: technical details, parts and science words</summary><div class="appendix-body">${specStrip}${whyRays}${termsSection}${partsSection}</div></details>`;
 
 const live = `
 const P = ${JSON.stringify(P)};
@@ -299,7 +300,7 @@ const CLOSE_ORDER = [...OPEN_ORDER].reverse();
 const STIFF = 62, DAMP = 14.2, SUBSTEPS = 4, STAGGER = 0.045;
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
-const readout = document.querySelector("[data-readout]");
+const readout = stage.closest(".iso-plate").querySelector("[data-readout]");
 const liveRegion = document.querySelector("[data-live]");
 const toggleButton = document.querySelector("[data-toggle]");
 const rays = stage.querySelector("[data-rays]");
@@ -468,10 +469,10 @@ apply();
 `;
 
 const html = k.pageHtml({
-  title: "Parabolic solar cooker — anatomy, exploded view and ray diagram",
+  title: "The Solar Oven — A User's Manual for Tibet",
   theme: THEME,
   width: 860,
-  body: `${head}${specStrip}<style>${PAGE_CSS}${RAY_CSS}</style>${anatomyPlate}<div class="controls"><button class="control" type="button" data-toggle aria-pressed="false">Take apart</button><span class="control-note">Space / Enter also toggles. Home assembles, End takes apart.</span><span class="sr-only" data-live aria-live="polite"></span></div><div class="ray-figure">${rayPlate}</div><section class="section" aria-labelledby="why-title"><div class="section-head"><span class="eyebrow">Optics</span><h2 id="why-title">Why the rays meet</h2></div><div class="why-grid"><div><p>For a paraboloid opening along the optical axis, the surface is <em>z</em> = <em>r</em>² / (4<em>f</em>). With <em>f</em> = 0.60 m, the rim (radius 0.60 m) sits 0.15 m above the vertex and the rim angle is 90°. The normal to the surface at each point is the angle bisector of the incident ray and the reflected ray, so every incident ray parallel to the principal axis is reflected through the focal point.</p><p>The drawing uses the ideal case: parallel incident rays. The Sun's disk is about 0.53° across, so real rays arrive within ±0.27° of parallel and form a small image at F rather than an infinitesimal point. That is why the receiver has a finite size.</p></div><div class="formula"><span>Surface</span><strong><em>z</em> = <em>r</em>² / (4<em>f</em>)</strong><span>Focus</span><strong><em>F</em> = (0, 0, <em>f</em>) above the vertex</strong><span>Rim angle</span><strong>2 arctan(<em>R</em> / <em>f</em>) = 90°</strong><span>Focal ratio</span><strong><em>f</em> / <em>D</em> = 0.50</strong></div></div></section>${howItWorks}${termsSection}${partsSection}<p class="safety"><strong>Safety:</strong> concentrated sunlight at and near F can ignite materials and cause severe burns. Never look into the dish or at the focus, and never leave the cooker aimed at the Sun unattended.</p><footer class="credit"><span>Figure 1–2 · parabolic solar cooker</span><span>Built with the Anatomy toolkit · optical model: z = r²/(4f), f = 0.60 m, D = 1.20 m</span></footer>`,
+  body: `${head}<style>${PAGE_CSS}${MANUAL_CSS}${RAY_CSS}</style>${manualProblem}${manualWhat}${anatomyPlate}<div class="controls"><button class="control" type="button" data-toggle aria-pressed="false">Take apart</button><span class="control-note">Space / Enter also toggles. Home assembles, End takes apart.</span><span class="sr-only" data-live aria-live="polite"></span></div>${manualHow}<div class="ray-figure">${rayPlate}</div>${manualHowSteps}${mirrorCompare}${stoveCompare}${tibet}${environment}${useOven}${safetySimple}${worksCited}${reflection}${appendix}<footer class="credit"><span>The Solar Oven · a user's manual for Tibet</span><span>Built with the Anatomy toolkit · optical model: z = r²/(4f), f = 0.60 m, D = 1.20 m</span></footer>`,
   script: kitScript() + live,
 });
 

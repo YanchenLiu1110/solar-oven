@@ -1,19 +1,23 @@
-# Parabolic solar cooker: anatomy and ray optics
+# The Solar Oven: a user's manual for Tibet
 
-A self-contained, interactive anatomy figure of a 1.20 m point-focus solar
-cooker. It has two plates:
+A self-contained, interactive **Unit 2: Sound and Light** user manual. The
+manual is written in simple English (CEFR A2) for the Criterion D task: a
+solar-oven manual for families in remote areas of Tibet, using a concave
+mirror to explain the working principle.
 
-- **Fig 1 — exploded anatomy.** 74 named parts in six assemblies, with a live
-  take-apart/assemble transition and a header readout. The optical axis is
-  drawn along the dish axis; the altitude–azimuth mount turns that axis toward
-  the Sun in use.
-- **Fig 2 — ray diagram.** A textbook-style section construction with parallel
-  incident rays from the Sun, reflected rays converging at the focal point F,
-  a principal axis, a receiver at F, and a focal-length dimension.
+The page combines the manual with two technical models:
 
-The page also includes the design numbers, a three-step working explanation,
-a glossary of the science terms, a parts list with functions, and a safety
-note. Everything is in English.
+- **Fig 1 — the Solar Oven.** 74 named parts in six assemblies, with a live
+  take-apart/assemble transition, a readout, incident rays, reflected rays
+  and the pot at the focal point.
+- **Fig 2 — the ray diagram.** A textbook-style section construction with
+  parallel incident rays from the Sun, reflected rays converging at the focal
+  point F, a principal axis, a receiver at F and a focal-length dimension.
+
+The manual body has eight short sections, a simple comparison with a concave
+mirror, two data examples for the environmental factor, a use guide, safety
+advice, a works-cited list in MLA format and a student reflection. The
+technical parts list, glossary and design numbers are in a collapsed appendix.
 
 ## Open
 
@@ -23,16 +27,19 @@ Home assembles; End takes it apart. `solar-cooker-light.html` is the same
 light-theme page, and `solar-cooker-dark.html` is the dark build.
 
 To open directly in the fully exploded state, append `?apart=1` to the URL.
+The group, class and date lines at the top are left blank for the student.
 
 ## Files
 
-- `solar-cooker.html` — light theme, default build.
+- `solar-cooker.html` — light theme, default build (the manual).
 - `solar-cooker-light.html`, `solar-cooker-dark.html` — explicit themes.
 - `solar-cooker-anatomy-exploded.png` — the fully taken-apart figure.
 - `solar-cooker-anatomy-assembled.png` — the working, assembled figure.
 - `solar-cooker-ray-diagram.png` — Fig 2.
-- `solar-cooker-page.png` — the full article.
-- `build.mjs` — builds the pages from the parts and optical model.
+- `solar-cooker-page.png` — the full manual page.
+- `solar-cooker-manual-cover.png` — the manual cover and first sections.
+- `manual.mjs` — the Unit 2 manual text, tables, data cards and works cited.
+- `build.mjs` — assembles the manual and the two models.
 - `model.mjs` — pure optical model: paraboloid, focal point, reflection.
 - `parts.mjs` — all 74 parts and the exploded assembly.
 - `raydiagram.mjs` — the 2D textbook ray construction.
@@ -47,6 +54,21 @@ node build.mjs
 
 `build.mjs --light` writes `solar-cooker-light.html` and `solar-cooker.html`;
 `build.mjs` writes `solar-cooker-dark.html`.
+
+## Assignment map
+
+- **D1:** Sections 2, 3 and 6, with Fig 1 and Fig 2. The manual explains the
+  concave mirror, incident rays, reflected rays, focal point and solar energy,
+  and links the oven to Tibet's high altitude and sunshine.
+- **D2:** Section 7. The environmental factor is supported by two data examples:
+  36% less wood in a solar-cooker test (GTZ) and 3.2 million deaths from
+  household air pollution in 2020 (WHO).
+- **D3:** Science terms are used throughout: light source, incident rays,
+  reflected rays, converge, focal point, solar energy, concave mirror, focal
+  length, reflection and refraction.
+- **D4:** Works Cited lists four sources in MLA format: GTZ, The Physics
+  Classroom, the State Council Information Office and the World Health
+  Organization.
 
 ## Model
 

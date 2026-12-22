@@ -139,7 +139,7 @@ const anatomyPlate = k.plateHtml({
     { mark: "dashed", label: "Handwheels and scales that turn the dish" },
   ],
   caption:
-    "The Solar Oven. The big dish is one concave mirror made of 12 mirror petals. The pot sits at the focal point F. Incident rays come from the Sun. Reflected rays go to the pot. Click the cooker to take it apart and see its parts.",
+    "The solar oven. The big dish is one concave mirror made of 12 mirror petals. The pot sits at the focal point F. Incident rays come from the Sun. Reflected rays go to the pot. Click the cooker to take it apart and see its parts.",
   body: `<div class="iso-stage anatomy-stage" tabindex="0" role="button" aria-pressed="false" aria-label="Solar cooker anatomy. Press Space or Enter to take it apart or assemble it.">${bodySvg}</div>`,
 });
 
@@ -270,7 +270,7 @@ const partsCards = [
 
 const partsSection = `
 <section class="section" aria-labelledby="parts-title">
-  <div class="section-head"><span class="eyebrow">Anatomy</span><h2 id="parts-title">Seventy-four parts, six assemblies</h2><p class="section-note">Small fasteners and the steam are drawn but not counted. The parts list follows the exploded view in the order the assemblies separate.</p></div>
+  <div class="section-head"><span class="eyebrow">Anatomy</span><h2 id="parts-title">Parts of the solar oven</h2><p class="section-note">The exploded view shows 74 parts in six assemblies. Small fasteners and the steam are drawn but not counted.</p></div>
   <div class="parts-grid">
     ${partsCards.map((card) => `<article class="part-card"><header><h3>${card.title}</h3><span>${card.count}</span></header><ul>${card.items.map(([name, use]) => `<li><strong>${name}</strong><span>${use}</span></li>`).join("")}</ul></article>`).join("")}
   </div>
@@ -278,7 +278,7 @@ const partsSection = `
 
 const termsSection = `
 <section class="section" aria-labelledby="terms-title">
-  <div class="section-head"><span class="eyebrow">Terms</span><h2 id="terms-title">The science words, used precisely</h2></div>
+  <div class="section-head"><span class="eyebrow">Terms</span><h2 id="terms-title">Science words</h2></div>
   <dl class="terms">${terms.map(([term, meaning]) => `<div><dt>${term}</dt><dd>${meaning}</dd></div>`).join("")}</dl>
 </section>`;
 

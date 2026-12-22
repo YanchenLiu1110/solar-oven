@@ -73,35 +73,35 @@ export const manualHead = `
   <h1 class="manual-title">THE SOLAR OVEN</h1>
   <p class="manual-subtitle">A simple way to cook with sunlight</p>
   <p class="manual-meta">Group members: Richard Liu Yanchen (刘衍辰) and Tyrone Zhao Youze (赵友泽) &nbsp;&nbsp; Class: 8.4 &nbsp;&nbsp; Date: 12/24/2026</p>
-  <p class="intro">This manual is for families in remote areas of Tibet. It shows how a solar oven can replace a wood stove. A solar oven uses the Sun, not wood. It can cook food and boil water.</p>
+  <p class="intro">This manual is for families in remote parts of Tibet. It shows how a solar oven can take the place of a wood stove. A solar oven uses sunlight, not wood. It can cook food and boil water.</p>
 </header>`;
 
 export const manualProblem = `
 <section class="section" id="problem" aria-labelledby="problem-title">
   <div class="section-head"><span class="eyebrow">1 · The problem</span><h2 id="problem-title">Wood smoke and cut trees</h2></div>
-  <p>In many homes in Tibet, people cook with a wood stove. They cut trees for firewood. The fire makes smoke. Smoke is bad for the eyes and lungs. Cutting many trees is bad for the land. Tibet has a special gift: strong sunlight. We can use it for cooking.</p>
-  <p>This manual shows a better way. It explains how a solar oven works and how it can replace a wood stove.</p>
+  <p>In many villages in Tibet, families cook on a wood stove. They cut trees for wood. The smoke stays in the house. It is bad for the eyes and lungs. Cutting trees is bad for the land, too. But Tibet has a lot of sun. We can use that sun for cooking.</p>
+  <p>This manual is about a solar oven. It can do the same job as a wood stove, but with sunlight.</p>
 </section>`;
 
 export const manualWhat = `
 <section class="section" id="what" aria-labelledby="what-title">
-  <div class="section-head"><span class="eyebrow">2 · What is it?</span><h2 id="what-title">A cooker that uses the Sun</h2></div>
-  <p>A solar oven is a cooker. It uses <strong>solar energy</strong> — energy from the Sun. It has a big <strong>concave mirror</strong>. A concave mirror is a mirror that curves in. The mirror collects the light. The bottom of the pot sits at the <strong>focal point</strong>. A solar oven has no fire. It makes no smoke.</p>
-  <p>Look at Figure 1. The big dish is the concave mirror. The pot is at the focal point F. The frame holds the dish. The wheels let you move it. Click the cooker to see its parts.</p>
+  <div class="section-head"><span class="eyebrow">2 · What is it?</span><h2 id="what-title">What is a solar oven?</h2></div>
+  <p>A solar oven cooks food with <strong>solar energy</strong>. Solar energy is energy from the Sun. The oven has a big <strong>concave mirror</strong>. A concave mirror is a mirror that curves in. The mirror catches the light and sends it to the pot. The bottom of the pot sits at the <strong>focal point</strong>. There is no fire and no smoke.</p>
+  <p>Look at Figure 1. The big dish is the concave mirror. The pot is at the focal point F. The frame holds the dish, and the wheels let you move it. Click the cooker to see its parts.</p>
 </section>`;
 
 export const manualHow = `
 <section class="section" id="how" aria-labelledby="how-title">
   <div class="section-head"><span class="eyebrow">3 · How does it work?</span><h2 id="how-title">Light from the Sun to the pot</h2></div>
-  <p>The Sun is the <strong>light source</strong>. It sends light to the oven. The light that comes to the dish is a set of <strong>incident rays</strong>. The rays are parallel. They go in the same direction, like train tracks. The Sun is very far away, so the rays come in almost parallel lines.</p>
-  <p>The dish is a concave mirror. When the incident rays hit the mirror, they bounce back. These are the <strong>reflected rays</strong>. The mirror is shaped so that the reflected rays <strong>converge</strong> — meet — at one point. This point is the <strong>focal point</strong>, F. This is a rule of concave mirrors (The Physics Classroom).</p>
-  <p>The pot sits at F. The pot takes in the solar energy from the light. The pot gets hot. Then it cooks the food or boils water. The light bounces off the mirror. It does not pass through a lens.</p>
+  <p>The Sun is our <strong>light source</strong>. It is very far away, so its light comes to the oven in parallel rays. These are the <strong>incident rays</strong>.</p>
+  <p>When the incident rays hit the mirror, they bounce back. These are the <strong>reflected rays</strong>. The mirror is shaped so that the reflected rays <strong>converge</strong>, or meet, at one point. That point is the <strong>focal point</strong>, F. This is how a concave mirror works (The Physics Classroom).</p>
+  <p>The pot sits at F. It takes in solar energy from the light and gets hot. Then it cooks the food or boils water. The light bounces off the mirror. It does not go through a lens.</p>
   <p>The distance from the mirror to F is the <strong>focal length</strong>. In this oven, f = 0.60 m.</p>
 </section>`;
 
 export const manualHowSteps = `
 <section class="section" aria-labelledby="steps-title">
-  <div class="section-head"><span class="eyebrow">In three steps</span><h2 id="steps-title">The idea in three sentences</h2></div>
+  <div class="section-head"><span class="eyebrow">In three steps</span><h2 id="steps-title">Three simple steps</h2></div>
   <div class="steps">
     <article class="step"><span class="step-num">01</span><h3>The Sun sends light.</h3><p>The Sun is the light source. The incident rays come to the mirror.</p></article>
     <article class="step"><span class="step-num">02</span><h3>The mirror sends the light to F.</h3><p>The reflected rays converge at the focal point.</p></article>
@@ -112,8 +112,8 @@ export const manualHowSteps = `
 export const mirrorCompare = `
 <section class="section" id="compare" aria-labelledby="compare-title">
   <div class="section-head"><span class="eyebrow">4 · The structure</span><h2 id="compare-title">The solar oven and a concave mirror</h2></div>
-  <p>The solar oven works like a concave mirror. The table shows the match.</p>
-  <div class="compare-wrap"><table class="compare"><thead><tr><th>A concave mirror</th><th>The Solar Oven</th></tr></thead><tbody>
+  <p>A solar oven works like a concave mirror. Here is how.</p>
+  <div class="compare-wrap"><table class="compare"><thead><tr><th>A concave mirror</th><th>The solar oven</th></tr></thead><tbody>
     <tr><td>It is a mirror that curves in.</td><td>The big dish is a concave mirror.</td></tr>
     <tr><td>A light source sends light to it.</td><td>The Sun is the light source.</td></tr>
     <tr><td>Incident rays hit the mirror.</td><td>Sunlight hits the dish.</td></tr>
@@ -122,14 +122,14 @@ export const mirrorCompare = `
     <tr><td>The focal length is the distance from the mirror to F.</td><td>The focal length f is 0.60 m.</td></tr>
     <tr><td>It is not a lens. The light reflects.</td><td>The oven uses reflection, not refraction.</td></tr>
   </tbody></table></div>
-  <p>A lens uses refraction: light bends as it passes through glass or water. A mirror uses reflection: light bounces back. The Solar Oven uses a mirror, not a lens.</p>
+  <p>A lens uses refraction: light bends when it goes through glass or water. A mirror uses reflection: light bounces back. The solar oven uses a mirror, not a lens.</p>
 </section>`;
 
 export const stoveCompare = `
 <section class="section" id="stove" aria-labelledby="stove-title">
-  <div class="section-head"><span class="eyebrow">5 · The change</span><h2 id="stove-title">Old stove or Solar Oven?</h2></div>
-  <p>A solar oven can replace a wood stove for cooking and boiling water. The table shows the change.</p>
-  <div class="compare-wrap"><table class="compare"><thead><tr><th>Wood stove</th><th>The Solar Oven</th></tr></thead><tbody>
+  <div class="section-head"><span class="eyebrow">5 · The change</span><h2 id="stove-title">Old stove or solar oven?</h2></div>
+  <p>A solar oven can cook food and boil water instead of a wood stove. Here is what changes.</p>
+  <div class="compare-wrap"><table class="compare"><thead><tr><th>Wood stove</th><th>The solar oven</th></tr></thead><tbody>
     <tr><td>Burns wood.</td><td>Uses solar energy from the Sun.</td></tr>
     <tr><td>Makes smoke.</td><td>Makes no smoke.</td></tr>
     <tr><td>Needs firewood.</td><td>Needs no wood.</td></tr>
@@ -138,8 +138,8 @@ export const stoveCompare = `
     <tr><td>Works at night and on cloudy days.</td><td>Works only in daylight and clear weather.</td></tr>
   </tbody></table></div>
   <div class="switch-box">
-    <p class="switch-title">Why switch to the Solar Oven?</p>
-    <p>The main reason is the environment. A wood stove burns wood and makes smoke. The smoke makes the air dirty. Cutting wood also takes away trees. The Solar Oven uses sunlight. It needs no wood and makes no smoke. So it protects the trees and the air.</p>
+    <p class="switch-title">Why switch to a solar oven?</p>
+    <p>For us, the main reason is the environment. A wood stove burns wood and makes smoke. The smoke makes the air dirty. Cutting wood also takes away trees. A solar oven uses sunlight. It needs no wood and makes no smoke. That is better for the trees and the air.</p>
   </div>
 </section>`;
 
@@ -148,26 +148,26 @@ export const tibet = `
   <div class="section-head"><span class="eyebrow">6 · Why Tibet?</span><h2 id="tibet-title">Strong sunlight, high mountains — environment</h2></div>
   <p>Tibet is high above sea level. Many places are more than 3,000 m high. The air is thin and dry. More sunlight reaches the ground. There are many clear days.</p>
   <div class="fact"><span class="fact-number">3,500</span><span class="fact-label">hours of sunshine in Lhasa every year</span><span class="fact-cite">State Council Information Office</span></div>
-  <p>This is a lot of sunlight. A solar oven needs strong, direct sunlight. Tibet has a lot of it. This is why the Solar Oven is suitable for Tibet. This is also the environmental reason: the Sun is clean energy, and using it can replace wood and reduce smoke.</p>
-  <p>The Solar Oven works best when the Sun is high. It needs a clear sky. It does not work at night. It does not work well on very cloudy days.</p>
+  <p>That is a lot of sunlight. A solar oven needs strong, direct sunlight, and Tibet has plenty. That makes it a good fit here. It is also good for the environment: the Sun is clean energy. Using it can mean less wood and less smoke.</p>
+  <p>A solar oven works best when the Sun is high and the sky is clear. It does not work at night, or on very cloudy days.</p>
 </section>`;
 
 export const environment = `
 <section class="section" id="environment" aria-labelledby="env-title">
   <div class="section-head"><span class="eyebrow">7 · The environment</span><h2 id="env-title">Two good reasons for the environment</h2></div>
-  <p>For this manual, we choose the environment. The environment is the air, land, and trees around us. A solar oven is good for the environment in two ways.</p>
+  <p>This part is about the environment. The environment is the air, the land and the trees around us. A solar oven helps the environment in two ways.</p>
   <div class="data-grid">
-    <article class="data-card"><span class="data-label">Less wood</span><strong class="data-number">36%</strong><p>In a one-year test in South Africa, families with a solar cooker saved 36% of their wood (GTZ). This means fewer trees are cut. Trees keep the soil on the hills. This is good for the land.</p></article>
-    <article class="data-card"><span class="data-label">Cleaner air</span><strong class="data-number">3.2 million</strong><p>The World Health Organization says smoke in the home — household air pollution — caused about 3.2 million deaths in 2020. More than 237,000 of them were children under 5 (World Health Organization). Much of this smoke comes from cooking with wood, animal dung, coal, and other fuels. A solar oven burns no wood. It makes no smoke. This is good for the air at home.</p></article>
+    <article class="data-card"><span class="data-label">Less wood</span><strong class="data-number">36%</strong><p>In a one-year test in South Africa, families with a solar cooker saved 36% of their wood (GTZ). So people cut fewer trees. Trees keep the soil on the hills. That is good for the land.</p></article>
+    <article class="data-card"><span class="data-label">Cleaner air</span><strong class="data-number">3.2 million</strong><p>The World Health Organization says smoke in the home — household air pollution — caused about 3.2 million deaths in 2020. More than 237,000 of them were children under 5 (World Health Organization). Much of this smoke comes from cooking with wood, animal dung, coal, and other fuels. A solar oven burns no wood. It makes no smoke. That means cleaner air at home.</p></article>
   </div>
-  <p>For these two reasons, the Solar Oven can help protect the land and the air.</p>
+  <p>So a solar oven can help keep the land and the air cleaner.</p>
 </section>`;
 
 export const useOven = `
 <section class="section" id="use" aria-labelledby="use-title">
-  <div class="section-head"><span class="eyebrow">8 · How to use it</span><h2 id="use-title">Cooking with the Sun</h2></div>
+  <div class="section-head"><span class="eyebrow">8 · How to use it</span><h2 id="use-title">How to use the solar oven</h2></div>
   <ol class="use-steps">
-    <li><strong>Pick a sunny place.</strong> Put the oven on flat ground. There should be no trees or houses in the way. Use it in the middle of the day, when the Sun is high.</li>
+    <li><strong>Pick a sunny spot.</strong> Put the oven on flat ground. There should be no trees or houses in the way. Use it in the middle of the day, when the Sun is high.</li>
     <li><strong>Turn the dish to the Sun.</strong> Use the small aiming tube on the rim. When the sunlight goes down the tube, the dish points at the Sun. Never look at the Sun.</li>
     <li><strong>Put the pot at F.</strong> Use a black pot. A black pot takes in more solar energy. Put it on the pot stand. The bottom of the pot must be at the focal point F. Close the lid.</li>
     <li><strong>Follow the Sun.</strong> Turn the dish a little every 20 to 30 minutes. The Sun moves in the sky. Keep the pot at F.</li>
@@ -175,7 +175,7 @@ export const useOven = `
   </ol>
 </section>`;
 
-export const safetySimple = `<p class="safety"><strong>Be safe:</strong> The focal point is very hot. Never look at it. Never put your hand or face at F. Use a cloth to move the pot. Keep children away. Do not leave the Solar Oven alone. If you see smoke or fire, move away and call for help.</p>`;
+export const safetySimple = `<p class="safety"><strong>Be safe:</strong> The focal point is very hot. Never look at it. Never put your hand or face at F. Use a cloth to move the pot. Keep children away. Do not leave the solar oven alone. If you see smoke or fire, move away and call for help.</p>`;
 
 export const worksCited = `
 <section class="section" id="references" aria-labelledby="ref-title">

@@ -10,7 +10,7 @@ The page includes:
 
 - an interactive 74-part anatomy figure with a take-apart/assemble control;
 - a ray diagram with incident rays, reflected rays and the focal point;
-- the user manual, environmental data, Works Cited and student reflection-free assignment content;
+- the user manual, environmental data and Works Cited;
 - a Light/Dark switch at the top right and the school logo at the top center.
 
 The project notes and rebuild instructions are in [`solar-cooker/README.md`](solar-cooker/README.md).

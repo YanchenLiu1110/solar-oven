@@ -59,7 +59,7 @@ switch and both theme token sets.
 
 - **D1:** Sections 2, 3 and 6, with Fig 1 and Fig 2. The manual explains the
   concave mirror, incident rays, reflected rays, focal point and solar energy,
-  and links the oven to Tibet's high altitude and sunshine.
+  and links the oven to Tibet's high altitude, sunshine and environment.
 - **D2:** Section 7. The environmental factor is supported by two data examples:
   36% less wood in a solar-cooker test (GTZ) and 3.2 million deaths from
   household air pollution in 2020 (WHO).
